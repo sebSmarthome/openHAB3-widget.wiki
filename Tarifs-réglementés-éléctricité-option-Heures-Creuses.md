@@ -9,7 +9,7 @@ items:
 * PART VARIABLE HC HT
 * PART VARIABLE HP TTC
 * PART VARIABLE HP HT
-* Date mise à jour
+* Début de validité du tarif
 * Puissance souscrite
 
 Nœuds Node-RED supplémentaire
