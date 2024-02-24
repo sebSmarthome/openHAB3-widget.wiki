@@ -2,6 +2,16 @@
 
 source des données : [Historique des tarifs réglementés de vente d'électricité pour les consommateurs résidentiels](https://www.data.gouv.fr/fr/datasets/historique-des-tarifs-reglementes-de-vente-delectricite-pour-les-consommateurs-residentiels/)
 
+items:
+* PART FIXE TTC
+* PART FIXE HT
+* PART VARIABLE HC TTC
+* PART VARIABLE HC HT
+* PART VARIABLE HP TTC
+* PART VARIABLE HP HT
+* Date mise à jour
+* Puissance souscrite
+
 Nœuds Node-RED supplémentaire
 * [iglass-logic-nodes](https://flows.nodered.org/node/iglass-logic-nodes)
 * [node-red-contrib-openhab3](https://flows.nodered.org/node/node-red-contrib-openhab3)
