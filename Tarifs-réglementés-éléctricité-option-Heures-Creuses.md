@@ -9,7 +9,7 @@ items:
 * PART VARIABLE HC HT - Number:Currency - Unit: EUR - stateDescription : %.4f €/kWh - Prix du kWh consommé en heures creuses, en euros hors taxes)
 * PART VARIABLE HP TTC - Number:Currency - Unit: EUR - stateDescription : %.4f €/kWh - Prix du kWh consommé en heures pleines, en euros toutes taxes comprises)
 * PART VARIABLE HP HT - Number:Currency - Unit: EUR - stateDescription : %.4f €/kWh - Prix du kWh consommé en heures pleines, en euros hors taxes)
-* DATE (Début de validité du tarif)
+* DATE - DateTime - stateDescription : %1$te %1$tB %1$tY - Début de validité du tarif
 * Puissance souscrite (puissance souscrite du point de livraison)
 
 Nœuds Node-RED supplémentaire
