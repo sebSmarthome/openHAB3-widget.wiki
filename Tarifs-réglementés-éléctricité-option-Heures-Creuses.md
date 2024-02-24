@@ -20,9 +20,9 @@ source des données : [Historique des tarifs réglementés de vente d'électrici
 > Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh
 * PART VARIABLE HP HT - Prix du kWh consommé en heures pleines, en euros hors taxes
 > Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh
-* DATE
-> DateTime<br>stateDescription : %1$te %1$tB %1$tY<br>Début de validité du tarif
-* Puissance souscrite (puissance souscrite du point de livraison)
+* DATE - Début de validité du tarif
+> DateTime<br>stateDescription : %1$te %1$tB %1$tY
+* Puissance souscrite - puissance souscrite du point de livraison
 
 ***
 
