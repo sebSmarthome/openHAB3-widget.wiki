@@ -5,8 +5,8 @@ Noeuds Node-RED
 * [node-red-contrib-openhab3](https://flows.nodered.org/node/node-red-contrib-openhab3)
 
 Code Widget
-
-`uid: frs_Tarifs_Elec_list_items
+`
+uid: frs_Tarifs_Elec_list_items
 tags:
   - list
 props:
