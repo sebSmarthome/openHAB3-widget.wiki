@@ -23,7 +23,12 @@ source des données : [Historique des tarifs réglementés de vente d'électrici
 * DATE - Début de validité du tarif
 > DateTime<br>stateDescription : %1$te %1$tB %1$tY
 * Puissance souscrite - puissance souscrite du point de livraison
-> Number<br>commandDescription: options: 6=6kVA,9=9kVA,12=12kVA,15=15kVA,18=18kVA,24=24kVA,30=30kVA,36=36kVA<br>stateDescription: options: 6=6kVA,9=9kVA,12=12kVA,15=15kVA,18=18kVA,24=24kVA,30=30kVA,36=36kVA
+> Number<br>commandDescription:
+>
+>> options: 6=6kVA,9=9kVA,12=12kVA,15=15kVA,18=18kVA,24=24kVA,30=30kVA,36=36kVA
+>
+> stateDescription:
+>> options: 6=6kVA,9=9kVA,12=12kVA,15=15kVA,18=18kVA,24=24kVA,30=30kVA,36=36kVA
 
 ***
 
