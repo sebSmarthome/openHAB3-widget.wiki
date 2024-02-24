@@ -3,14 +3,14 @@
 source des données : [Historique des tarifs réglementés de vente d'électricité pour les consommateurs résidentiels](https://www.data.gouv.fr/fr/datasets/historique-des-tarifs-reglementes-de-vente-delectricite-pour-les-consommateurs-residentiels/)
 
 items:
-* PART FIXE TTC
-* PART FIXE HT
-* PART VARIABLE HC TTC
-* PART VARIABLE HC HT
-* PART VARIABLE HP TTC
-* PART VARIABLE HP HT
+* PART FIXE TTC (Prix de l'abonnement annuel, en euros toutes taxes comprises)
+* PART FIXE HT (Prix de l'abonnement annuel, en euros hors taxes)
+* PART VARIABLE HC TTC (Prix du kWh consommé en heures creuses, en euros toutes taxes comprises)
+* PART VARIABLE HC HT (Prix du kWh consommé en heures creuses, en euros hors taxes)
+* PART VARIABLE HP TTC (Prix du kWh consommé en heures pleines, en euros toutes taxes comprises)
+* PART VARIABLE HP HT (Prix du kWh consommé en heures pleines, en euros hors taxes)
 * Début de validité du tarif
-* Puissance souscrite
+* Puissance souscrite (puissance souscrite du point de livraison)
 
 Nœuds Node-RED supplémentaire
 * [iglass-logic-nodes](https://flows.nodered.org/node/iglass-logic-nodes)
