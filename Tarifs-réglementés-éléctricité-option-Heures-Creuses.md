@@ -32,6 +32,10 @@ source des données : [Historique des tarifs réglementés de vente d'électrici
 
 ***
 
+### Widget
+
+[frs_TarifsHC_Elec_list_item](https://github.com/sebSmarthome/openHAB3-widget/tree/main/List_Item_for_use_with_List_Card/TarifsHC_Electricity_List_Item)
+
 ### Nœuds Node-RED supplémentaire
 
 * [iglass-logic-nodes](https://flows.nodered.org/node/iglass-logic-nodes)
