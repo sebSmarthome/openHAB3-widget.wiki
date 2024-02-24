@@ -8,18 +8,18 @@ source des données : [Historique des tarifs réglementés de vente d'électrici
 
 ### items:
 
-* PART FIXE TTC
-> Number:Currency<br>Unit: EUR<br>stateDescription : %.2f €/mois<br>Prix de l'abonnement annuel, en euros toutes taxes comprises
-* PART FIXE HT
-> Number:Currency<br>Unit: EUR<br>stateDescription : %.2f €/mois<br>Prix de l'abonnement annuel, en euros hors taxes
-* PART VARIABLE HC TTC
-> Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh<br>Prix du kWh consommé en heures creuses, en euros toutes taxes comprises
-* PART VARIABLE HC HT
-> Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh<br>Prix du kWh consommé en heures creuses, en euros hors taxes
-* PART VARIABLE HP TTC
-> Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh<br>Prix du kWh consommé en heures pleines, en euros toutes taxes comprises
-* PART VARIABLE HP HT
-> Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh<br>Prix du kWh consommé en heures pleines, en euros hors taxes
+* PART FIXE TTC - Prix de l'abonnement annuel, en euros toutes taxes comprises
+> Number:Currency<br>Unit: EUR<br>stateDescription : %.2f €/mois
+* PART FIXE HT - Prix de l'abonnement annuel, en euros hors taxes
+> Number:Currency<br>Unit: EUR<br>stateDescription : %.2f €/mois
+* PART VARIABLE HC TTC - Prix du kWh consommé en heures creuses, en euros toutes taxes comprises
+> Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh
+* PART VARIABLE HC HT - Prix du kWh consommé en heures creuses, en euros hors taxes
+> Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh
+* PART VARIABLE HP TTC - Prix du kWh consommé en heures pleines, en euros toutes taxes comprises
+> Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh
+* PART VARIABLE HP HT - Prix du kWh consommé en heures pleines, en euros hors taxes
+> Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh
 * DATE
 > DateTime<br>stateDescription : %1$te %1$tB %1$tY<br>Début de validité du tarif
 * Puissance souscrite (puissance souscrite du point de livraison)
