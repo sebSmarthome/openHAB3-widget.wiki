@@ -1,4 +1,4 @@
-Tarifs réglementés abonnement Heures creuses/Heures pleines<br>choix de la puissance d'abonnement
+Tarifs réglementés abonnement Heures creuses/Heures pleines<br>- choix de la puissance d'abonnement
 
 <img src="https://github.com/sebSmarthome/openHAB3-widget/assets/101455541/5919c6f3-3555-482c-bb6d-0f73fd13aeae" width="354" height="273">
 
