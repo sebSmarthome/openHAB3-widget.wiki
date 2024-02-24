@@ -25,10 +25,10 @@ source des données : [Historique des tarifs réglementés de vente d'électrici
 * Puissance souscrite - puissance souscrite du point de livraison
 > Number<br>commandDescription:
 >
->> options: 6=6kVA,9=9kVA,12=12kVA,15=15kVA,18=18kVA,24=24kVA,30=30kVA,36=36kVA
+> - options: 6=6kVA,9=9kVA,12=12kVA,15=15kVA,18=18kVA,24=24kVA,30=30kVA,36=36kVA
 >
 > stateDescription:
->> options: 6=6kVA,9=9kVA,12=12kVA,15=15kVA,18=18kVA,24=24kVA,30=30kVA,36=36kVA
+> -  options: 6=6kVA,9=9kVA,12=12kVA,15=15kVA,18=18kVA,24=24kVA,30=30kVA,36=36kVA
 
 ***
 
