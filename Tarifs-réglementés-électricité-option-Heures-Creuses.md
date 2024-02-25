@@ -8,7 +8,7 @@ source des données : [Historique des tarifs réglementés de vente d'électrici
 
 ***
 
-### items:
+### Items
 
 * PART FIXE TTC - Prix de l'abonnement mensuel, en euros toutes taxes comprises
 > Number:Currency<br>Unit: EUR<br>stateDescription : %.2f €/mois
@@ -198,7 +198,7 @@ slots:
 
 ***
 
-### Nœuds Node-RED supplémentaire
+### Nœuds Node-RED
 
 * [iglass-logic-nodes](https://flows.nodered.org/node/iglass-logic-nodes)
 * [node-red-contrib-openhab3](https://flows.nodered.org/node/node-red-contrib-openhab3)
