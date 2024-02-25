@@ -1,6 +1,6 @@
 Flow Node-RED et widget pour affichage des tarifs réglementés (abonnement Base)<br>Choix de la puissance souscrite (3kVA-6kVA-9kVA-12kVA-15kVA)
 
-<img src="https://github.com/sebSmarthome/openHAB3-widget/assets/101455541/4702275a-72f9-43ea-abbf-d35c4119d033" width="369" height="287">
+<img src="https://raw.githubusercontent.com/sebSmarthome/openHAB3-widget/main/List_Item_for_use_with_List_Card/TarifsBase_Electricity_List_Item/screenshots/tarifsbase.jpg" width="369" height="287">
 
 ***
 
