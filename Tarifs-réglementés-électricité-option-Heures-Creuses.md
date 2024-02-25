@@ -1,6 +1,6 @@
 Flow Node-RED et widget pour affichage des tarifs réglementés (abonnement Heures creuses/Heures pleines)<br>Choix de la puissance souscrite (6kVA-9kVA-12kVA-15kVA-18kVA-24kVA-30kVA-36kVA)
 
-<img src="https://github.com/sebSmarthome/openHAB3-widget/assets/101455541/b9ee72b0-4020-4330-8940-41fba9b53fdc" width="387" height="346">
+<img src="https://raw.githubusercontent.com/sebSmarthome/openHAB3-widget/main/List_Item_for_use_with_List_Card/TarifsHC_Electricity_List_Item/screenshots/tarifselec.jpg" width="387" height="346">
 
 ***
 
@@ -31,6 +31,12 @@ Source des données : [Historique des tarifs réglementés de vente d'électrici
 >
 > stateDescription:
 > -  options: 6=6kVA,9=9kVA,12=12kVA,15=15kVA,18=18kVA,24=24kVA,30=30kVA,36=36kVA
+
+***
+
+### Widget
+
+[frs_TarifsHC_Elec_list_item](https://github.com/sebSmarthome/openHAB3-widget/tree/main/List_Item_for_use_with_List_Card/TarifsHC_Electricity_List_Item)
 
 ***
 
@@ -357,7 +363,7 @@ Source des données : [Historique des tarifs réglementés de vente d'électrici
         "z": "e9e79312e070d9ae",
         "name": "",
         "controller": "",
-        "itemname": "TarifsElectricite_Date",
+        "itemname": "",
         "topic": "ItemCommand",
         "payload": "",
         "onlywhenchanged": false,
@@ -398,7 +404,7 @@ Source des données : [Historique des tarifs réglementés de vente d'électrici
         "z": "e9e79312e070d9ae",
         "name": "",
         "controller": "",
-        "itemname": "TarifsElectricite_PART_FIXE_HT",
+        "itemname": "",
         "topic": "ItemCommand",
         "payload": "",
         "onlywhenchanged": false,
@@ -414,7 +420,7 @@ Source des données : [Historique des tarifs réglementés de vente d'électrici
         "z": "e9e79312e070d9ae",
         "name": "",
         "controller": "",
-        "itemname": "TarifsElectricite_PART_FIXE_TTC",
+        "itemname": "",
         "topic": "ItemCommand",
         "payload": "",
         "onlywhenchanged": false,
@@ -740,7 +746,7 @@ Source des données : [Historique des tarifs réglementés de vente d'électrici
         "z": "e9e79312e070d9ae",
         "name": "",
         "controller": "",
-        "itemname": "TarifsElectricite_PART_VARIABLE_HC_TTC",
+        "itemname": "",
         "topic": "ItemCommand",
         "payload": "",
         "onlywhenchanged": false,
@@ -756,7 +762,7 @@ Source des données : [Historique des tarifs réglementés de vente d'électrici
         "z": "e9e79312e070d9ae",
         "name": "",
         "controller": "",
-        "itemname": "TarifsElectricite_PART_VARIABLE_HP_HT",
+        "itemname": "",
         "topic": "ItemCommand",
         "payload": "",
         "onlywhenchanged": false,
@@ -772,7 +778,7 @@ Source des données : [Historique des tarifs réglementés de vente d'électrici
         "z": "e9e79312e070d9ae",
         "name": "",
         "controller": "",
-        "itemname": "TarifsElectricite_PART_VARIABLE_HP_TTC",
+        "itemname": "",
         "topic": "ItemCommand",
         "payload": "",
         "onlywhenchanged": false,
@@ -1044,7 +1050,7 @@ Source des données : [Historique des tarifs réglementés de vente d'électrici
         "z": "e9e79312e070d9ae",
         "name": "",
         "controller": "",
-        "itemname": "TarifsElectricite_Puissance_souscrite",
+        "itemname": "",
         "topic": "",
         "initialstate": true,
         "whenupdated": false,
@@ -1223,168 +1229,4 @@ Source des données : [Historique des tarifs réglementés de vente d'électrici
         "description": "puissance"
     }
 ]
-```
-
-***
-
-### Widget
-
-[frs_TarifsHC_Elec_list_item](https://github.com/sebSmarthome/openHAB3-widget/tree/main/List_Item_for_use_with_List_Card/TarifsHC_Electricity_List_Item)
-
-```yaml
-uid: frs_TarifsHC_Elec_list_item
-tags:
-  - list
-props:
-  parameters:
-    - default: Tarif Réglementé
-      description: Header Title
-      label: Title
-      name: HeaderTitle
-      required: false
-      type: TEXT
-    - context: item
-      description: Tarif PART FIXE HT
-      label: Item
-      name: PART_FIXE_HT_item
-      required: false
-      type: TEXT
-    - context: item
-      description: Tarif PART FIXE TTC
-      label: Item
-      name: PART_FIXE_TTC_item
-      required: false
-      type: TEXT
-    - context: item
-      description: Tarif Heures creuses HT
-      label: Item
-      name: HC_HT_item
-      required: false
-      type: TEXT
-    - context: item
-      description: Tarif Heures creuses TTC
-      label: Item
-      name: HC_TTC_item
-      required: false
-      type: TEXT
-    - context: item
-      description: Tarif Heures pleines HT
-      label: Item
-      name: HP_HT_item
-      required: false
-      type: TEXT
-    - context: item
-      description: Tarif Heures pleines TTC
-      label: Item
-      name: HP_TTC_item
-      required: false
-      type: TEXT
-    - context: item
-      description: Date debut
-      label: Item
-      name: Date_item
-      required: false
-      type: TEXT
-    - context: item
-      description: Puissance Souscrite
-      label: Item
-      name: Puissance_Souscrite_item
-      required: false
-      type: TEXT
-  parameterGroups: []
-timestamp: Feb 24, 2024, 11:18:30 AM
-component: oh-list-item
-config:
-  after: =@props.Puissance_Souscrite_item
-  icon: f7:money_euro
-  style:
-    --f7-list-item-after-font-size: 16px
-    --f7-list-item-after-text-color: "=themeOptions.dark === 'dark' ?
-      'rgb(180,180,180)' : 'rgb(80,80,80)'"
-  subtitle: ="30A - mono"
-  title: =props.HeaderTitle
-slots:
-  accordion:
-    - component: f7-list
-      config:
-        mediaList: true
-        style:
-          background-color: "=themeOptions.dark === 'dark' ? 'rgb(35, 35, 35)' : 'rgb(247,
-            247, 247)'"
-      slots:
-        default:
-          - component: oh-label-item
-            config:
-              after: =@props.PART_FIXE_TTC_item
-              mediaList: true
-              style:
-                --f7-list-item-after-font-size: 15px
-                --f7-list-item-after-text-color: "=themeOptions.dark === 'dark' ?
-                  'rgb(180,180,180)' : 'rgb(100,100,100)'"
-                --f7-list-item-subtitle-font-size: 14px
-                --f7-list-item-subtitle-text-color: "=themeOptions.dark === 'dark' ?
-                  'rgb(180,180,180)' : 'rgb(100,100,100)'"
-                --f7-list-item-title-font-size: 15px
-                --f7-list-item-title-text-color: "=themeOptions.dark === 'dark' ?
-                  'rgb(180,180,180)' : 'rgb(100,100,100)'"
-              subtitle: =@props.PART_FIXE_HT_item + " HT"
-              title: ="Abonnement"
-          - component: oh-label-item
-            config:
-              after: =@props.HC_TTC_item
-              mediaList: true
-              style:
-                --f7-list-item-after-font-size: 15px
-                --f7-list-item-after-text-color: "=themeOptions.dark === 'dark' ?
-                  'rgb(180,180,180)' : 'rgb(100,100,100)'"
-                --f7-list-item-subtitle-font-size: 14px
-                --f7-list-item-subtitle-text-color: "=themeOptions.dark === 'dark' ?
-                  'rgb(180,180,180)' : 'rgb(100,100,100)'"
-                --f7-list-item-title-font-size: 15px
-                --f7-list-item-title-text-color: "=themeOptions.dark === 'dark' ?
-                  'rgb(180,180,180)' : 'rgb(100,100,100)'"
-              subtitle: =@props.HC_HT_item + " HT"
-              title: ="Conso heures creuses"
-          - component: oh-label-item
-            config:
-              after: =@props.HP_TTC_item
-              mediaList: true
-              style:
-                --f7-list-item-after-font-size: 15px
-                --f7-list-item-after-text-color: "=themeOptions.dark === 'dark' ?
-                  'rgb(180,180,180)' : 'rgb(100,100,100)'"
-                --f7-list-item-subtitle-font-size: 14px
-                --f7-list-item-subtitle-text-color: "=themeOptions.dark === 'dark' ?
-                  'rgb(180,180,180)' : 'rgb(100,100,100)'"
-                --f7-list-item-title-font-size: 15px
-                --f7-list-item-title-text-color: "=themeOptions.dark === 'dark' ?
-                  'rgb(180,180,180)' : 'rgb(100,100,100)'"
-              subtitle: =@props.HP_HT_item + " HT"
-              title: ="Conso heures pleines"
-          - component: oh-label-item
-            config:
-              action: options
-              actionItem: =props.Puissance_Souscrite_item
-              item: =props.Puissance_Souscrite_item
-              mediaList: false
-              style:
-                --f7-list-item-after-font-size: 15px
-                --f7-list-item-after-text-color: "=themeOptions.dark === 'dark' ?
-                  'rgb(180,180,180)' : 'rgb(100,100,100)'"
-                --f7-list-item-title-font-size: 15px
-                --f7-list-item-title-text-color: "=themeOptions.dark === 'dark' ?
-                  'rgb(180,180,180)' : 'rgb(100,100,100)'"
-              title: ="Puissance souscrite"
-          - component: oh-label-item
-            config:
-              after: =@props.Date_item
-              mediaList: false
-              style:
-                --f7-list-item-after-font-size: 15px
-                --f7-list-item-after-text-color: "=themeOptions.dark === 'dark' ?
-                  'rgb(180,180,180)' : 'rgb(100,100,100)'"
-                --f7-list-item-title-font-size: 15px
-                --f7-list-item-title-text-color: "=themeOptions.dark === 'dark' ?
-                  'rgb(180,180,180)' : 'rgb(100,100,100)'"
-              title: ="Tarifs en vigueur depuis le:"
 ```
