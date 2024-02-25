@@ -10,7 +10,7 @@ Source des données : [Historique des tarifs réglementés de vente d'électrici
 
 ### Items
 
-[Tarifs_HCHP_Electricity.items](https://raw.githubusercontent.com/sebSmarthome/openHAB3-widget/main/Node-RED_Flows/Tarifs_HCHP_Electricity/Tarifs_HCHP_Electricity.items)
+[Tarifs_HCHP_Electricity.items](https://raw.githubusercontent.com/sebSmarthome/openHAB3-widget/main/Tutorial%20Codes/Tarifs_HCHP_Electricity/Tarifs_HCHP_Electricity.items)
 
 * **Tarifs_HCHP_PART_FIXE_TTC** - Prix de l'abonnement mensuel, en euros toutes taxes comprises
 <br>Number:Currency<br>Unit: EUR<br>stateDescription : %.2f €/mois
@@ -59,9 +59,9 @@ Number Tarifs_HCHP_Puissance_souscrite "Puissance souscrite" <f7:bolt_fill> (Ele
 
 ### Flow Node-RED
 
-![TarifsNodeRed](https://raw.githubusercontent.com/sebSmarthome/openHAB3-widget/main/Node-RED_Flows/Tarifs_HCHP_Electricity/TarifsHCNodeRed.jpg)
+![TarifsNodeRed](https://raw.githubusercontent.com/sebSmarthome/openHAB3-widget/main/Tutorial%20Codes/Tarifs_HCHP_Electricity/TarifsHCNodeRed.jpg)
 
-[Tarifs_HCHP_Electricity.json](https://raw.githubusercontent.com/sebSmarthome/openHAB3-widget/main/Node-RED_Flows/Tarifs_HCHP_Electricity/Tarifs_HCHP_Electricity.json)
+[Tarifs_HCHP_Electricity.json](https://raw.githubusercontent.com/sebSmarthome/openHAB3-widget/main/Tutorial%20Codes/Tarifs_HCHP_Electricity/Tarifs_HCHP_Electricity.json)
 
 ```json
 [
