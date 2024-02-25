@@ -1,4 +1,4 @@
-Flow Node-RED et widget pour affichage des tarifs réglementés (abonnement Heures creuses/Heures pleines)<br>- choix de la puissance d'abonnement
+Flow Node-RED et widget pour affichage des tarifs réglementés (abonnement Heures creuses/Heures pleines)<br>Choix de la puissance souscrite (6kVA-9kVA-12kVA-15kVA-18kVA-24kVA-30kVA-36kVA)
 
 <img src="https://github.com/sebSmarthome/openHAB3-widget/assets/101455541/b9ee72b0-4020-4330-8940-41fba9b53fdc" width="387" height="346">
 
