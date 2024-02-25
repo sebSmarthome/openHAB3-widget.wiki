@@ -12,23 +12,19 @@ Source des données : [Historique des tarifs réglementés de vente d'électrici
 
 [Tarifs_Base_Electricity.items](https://raw.githubusercontent.com/sebSmarthome/openHAB3-widget/main/Node-RED_Flows/Tarifs_Base_Electricity/Tarifs_Base_Electricity.items)
 
-* Tarifs_Base_PART_FIXE_TTC - Prix de l'abonnement mensuel, en euros toutes taxes comprises
-> Number:Currency<br>Unit: EUR<br>stateDescription : %.2f €/mois
-* Tarifs_Base_PART_FIXE_HT - Prix de l'abonnement mensuel, en euros hors taxes
-> Number:Currency<br>Unit: EUR<br>stateDescription : %.2f €/mois
-* Tarifs_Base_PART_VARIABLE_TTC - Prix du kWh consommé, en euros toutes taxes comprises
-> Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh
-* Tarifs_Base_PART_VARIABLE_HT - Prix du kWh consommé, en euros hors taxes
-> Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh
-* Tarifs_Base_Date - Début de validité du tarif
-> DateTime<br>stateDescription : %1$te %1$tB %1$tY
-* Tarifs_Base_Puissance_souscrite - puissance souscrite du point de livraison
-> Number<br>commandDescription:
->
-> - options: 3=3kVA,6=6kVA,9=9kVA,12=12kVA,15=15kVA
->
-> stateDescription:
-> -  options: 3=3kVA,6=6kVA,9=9kVA,12=12kVA,15=15kVA
+* **Tarifs_Base_PART_FIXE_TTC** - Prix de l'abonnement mensuel, en euros toutes taxes comprises
+<br>Number:Currency<br>Unit: EUR<br>stateDescription : %.2f €/mois
+* **Tarifs_Base_PART_FIXE_HT** - Prix de l'abonnement mensuel, en euros hors taxes
+<br>Number:Currency<br>Unit: EUR<br>stateDescription : %.2f €/mois
+* **Tarifs_Base_PART_VARIABLE_TTC** - Prix du kWh consommé, en euros toutes taxes comprises
+<br>Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh
+* **Tarifs_Base_PART_VARIABLE_HT** - Prix du kWh consommé, en euros hors taxes
+<br>Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh
+* **Tarifs_Base_Date** - Début de validité du tarif
+<br>DateTime<br>stateDescription : %1$te %1$tB %1$tY
+* **Tarifs_Base_Puissance_souscrite** - puissance souscrite du point de livraison
+<br>Number<br>commandDescription: options: 3=3kVA,6=6kVA,9=9kVA,12=12kVA,15=15kVA
+<br>stateDescription: options: 3=3kVA,6=6kVA,9=9kVA,12=12kVA,15=15kVA
 
 ```
 Group Electricite_Tarifs_Base
