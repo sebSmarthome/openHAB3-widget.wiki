@@ -47,7 +47,7 @@ Source des données : [Historique des tarifs réglementés de vente d'électrici
 
 ![TarifsBaseNodeRed](https://github.com/sebSmarthome/openHAB3-widget/assets/101455541/7f20d30b-9eab-465a-93d9-5676a07414b2)
 
-[flows.json](https://github.com/sebSmarthome/openHAB3-widget/files/14396628/flows.json)
+[flows.json](https://raw.githubusercontent.com/sebSmarthome/openHAB3-widget/main/Node-RED_Flows/Tarifs_Base_Electricity/Tarifs_Base_Electricity.json)
 
 ```json
 [
