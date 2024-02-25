@@ -10,27 +10,41 @@ Source des données : [Historique des tarifs réglementés de vente d'électrici
 
 ### Items
 
-* PART FIXE TTC - Prix de l'abonnement mensuel, en euros toutes taxes comprises
+[Tarifs_HCHP_Electricity.items](https://raw.githubusercontent.com/sebSmarthome/openHAB3-widget/main/Node-RED_Flows/Tarifs_HCHP_Electricity/Tarifs_HCHP_Electricity.items)
+
+* Tarifs_HCHP_PART_FIXE_TTC - Prix de l'abonnement mensuel, en euros toutes taxes comprises
 > Number:Currency<br>Unit: EUR<br>stateDescription : %.2f €/mois
-* PART FIXE HT - Prix de l'abonnement mensuel, en euros hors taxes
+* Tarifs_HCHP_PART_FIXE_HT - Prix de l'abonnement mensuel, en euros hors taxes
 > Number:Currency<br>Unit: EUR<br>stateDescription : %.2f €/mois
-* PART VARIABLE HC TTC - Prix du kWh consommé en heures creuses, en euros toutes taxes comprises
+* Tarifs_HCHP_PART_VARIABLE_HC_TTC - Prix du kWh consommé en heures creuses, en euros toutes taxes comprises
 > Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh
-* PART VARIABLE HC HT - Prix du kWh consommé en heures creuses, en euros hors taxes
+* Tarifs_HCHP_PART_VARIABLE_HC_HT - Prix du kWh consommé en heures creuses, en euros hors taxes
 > Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh
-* PART VARIABLE HP TTC - Prix du kWh consommé en heures pleines, en euros toutes taxes comprises
+* Tarifs_HCHP_PART_VARIABLE_HP_TTC - Prix du kWh consommé en heures pleines, en euros toutes taxes comprises
 > Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh
-* PART VARIABLE HP HT - Prix du kWh consommé en heures pleines, en euros hors taxes
+* Tarifs_HCHP_PART_VARIABLE_HP_HT - Prix du kWh consommé en heures pleines, en euros hors taxes
 > Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh
-* DATE - Début de validité du tarif
+* Tarifs_HCHP_Date - Début de validité du tarif
 > DateTime<br>stateDescription : %1$te %1$tB %1$tY
-* Puissance souscrite - puissance souscrite du point de livraison
+* Tarifs_HCHP_Puissance_souscrite - puissance souscrite du point de livraison
 > Number<br>commandDescription:
 >
 > - options: 6=6kVA,9=9kVA,12=12kVA,15=15kVA,18=18kVA,24=24kVA,30=30kVA,36=36kVA
 >
 > stateDescription:
 > -  options: 6=6kVA,9=9kVA,12=12kVA,15=15kVA,18=18kVA,24=24kVA,30=30kVA,36=36kVA
+
+```
+Group Electricite_Tarifs_HCHP
+Number:Currency Tarifs_HCHP_PART_FIXE_HT "Abonnement HT" <f7:money_euro> (Electricite_Tarifs_HCHP) {unit="EUR", stateDescription=""[pattern="%.2f €"]}
+Number:Currency Tarifs_HCHP_PART_FIXE_TTC "Abonnement TTC" <f7:money_euro> (Electricite_Tarifs_HCHP) {unit="EUR", stateDescription=""[pattern="%.2f €"]}
+Number:Currency Tarifs_HCHP_PART_VARIABLE_HC_HT "Consommation Heures creuses HT" <f7:money_euro> (Electricite_Tarifs_HCHP) {unit="EUR", stateDescription=""[pattern="%.4f €"]}
+Number:Currency Tarifs_HCHP_PART_VARIABLE_HC_TTC "Consommation Heures creuses TTC" <f7:money_euro> (Electricite_Tarifs_HCHP) {unit="EUR", stateDescription=""[pattern="%.4f €"]}
+Number:Currency Tarifs_HCHP_PART_VARIABLE_HP_HT "Consommation Heures pleines HT" <f7:money_euro> (Electricite_Tarifs_HCHP) {unit="EUR", stateDescription=""[pattern="%.4f €"]}
+Number:Currency Tarifs_HCHP_PART_VARIABLE_HP_TTC "Consommation Heures pleines TTC" <f7:money_euro> (Electricite_Tarifs_HCHP) {unit="EUR", stateDescription=""[pattern="%.4f €"]}
+DateTime Tarifs_HCHP_Date "Début validité tarif" <f7:calendar_today> (Electricite_Tarifs_HCHP) {stateDescription=""[pattern="%1$te %1$tB %1$tY"]}
+Number Tarifs_HCHP_Puissance_souscrite "Puissance souscrite" <f7:bolt_fill> (Electricite_Tarifs_HCHP) {stateDescription=""[options="3=3kVA,6=6kVA,9=9kVA,12=12kVA,15=15kVA"], commandDescription=""[options="3=3kVA,6=6kVA,9=9kVA,12=12kVA,15=15kVA"]}
+```
 
 ***
 
