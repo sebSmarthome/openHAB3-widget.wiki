@@ -10,9 +10,9 @@ source des données : [Historique des tarifs réglementés de vente d'électrici
 
 ### items:
 
-* PART FIXE TTC - Prix de l'abonnement annuel, en euros toutes taxes comprises
+* PART FIXE TTC - Prix de l'abonnement mensuel, en euros toutes taxes comprises
 > Number:Currency<br>Unit: EUR<br>stateDescription : %.2f €/mois
-* PART FIXE HT - Prix de l'abonnement annuel, en euros hors taxes
+* PART FIXE HT - Prix de l'abonnement mensuel, en euros hors taxes
 > Number:Currency<br>Unit: EUR<br>stateDescription : %.2f €/mois
 * PART VARIABLE HC TTC - Prix du kWh consommé en heures creuses, en euros toutes taxes comprises
 > Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh
