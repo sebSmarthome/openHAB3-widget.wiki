@@ -12,17 +12,17 @@ Source des données : [Historique des tarifs réglementés de vente d'électrici
 
 [Tarifs_Base_Electricity.items](https://raw.githubusercontent.com/sebSmarthome/openHAB3-widget/main/Node-RED_Flows/Tarifs_Base_Electricity/Tarifs_Base_Electricity.items)
 
-* PART FIXE TTC - Prix de l'abonnement mensuel, en euros toutes taxes comprises
+* Tarifs_Base_PART_FIXE_TTC - Prix de l'abonnement mensuel, en euros toutes taxes comprises
 > Number:Currency<br>Unit: EUR<br>stateDescription : %.2f €/mois
-* PART FIXE HT - Prix de l'abonnement mensuel, en euros hors taxes
+* Tarifs_Base_PART_FIXE_HT - Prix de l'abonnement mensuel, en euros hors taxes
 > Number:Currency<br>Unit: EUR<br>stateDescription : %.2f €/mois
-* PART VARIABLE TTC - Prix du kWh consommé, en euros toutes taxes comprises
+* Tarifs_Base_PART_VARIABLE_TTC - Prix du kWh consommé, en euros toutes taxes comprises
 > Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh
-* PART VARIABLE HT - Prix du kWh consommé, en euros hors taxes
+* Tarifs_Base_PART_VARIABLE_HT - Prix du kWh consommé, en euros hors taxes
 > Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh
-* DATE - Début de validité du tarif
+* Tarifs_Base_Date - Début de validité du tarif
 > DateTime<br>stateDescription : %1$te %1$tB %1$tY
-* Puissance souscrite - puissance souscrite du point de livraison
+* Tarifs_Base_Puissance_souscrite - puissance souscrite du point de livraison
 > Number<br>commandDescription:
 >
 > - options: 3=3kVA,6=6kVA,9=9kVA,12=12kVA,15=15kVA
