@@ -890,7 +890,7 @@ Number Tarifs_Base_Puissance_souscrite "Puissance souscrite" <f7:bolt_fill> (Ele
         "username": "",
         "password": "",
         "ohversion": "v3",
-        "token": "oh.nodered2024.QoJvbHq77YBqdc6nNqB7Da50U6pv9SomMq1aPrOamVYGiERTn9U6ozJuR9VjJtEOjVtmjCQZVoEWvliWcbDmqw"
+        "token": ""
     },
     {
         "id": "49e2d5c72b801c1b",
