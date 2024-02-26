@@ -10,7 +10,7 @@ Source des données : [Historique des tarifs réglementés de vente d'électrici
 
 ### Items
 
-[Tarifs_Base_Electricity.items](https://raw.githubusercontent.com/sebSmarthome/openHAB3-widget/main/Tutorial%20Codes/Tarifs_Base_Electricity/Tarifs_Base_Electricity.items)
+[Tarifs_Base_Electricity.items](https://raw.githubusercontent.com/sebSmarthome/openHAB3-widget/main/Wiki_Documents/Tarifs_Base_Electricity/Tarifs_Base_Electricity.items)
 
 * **Tarifs_Base_PART_FIXE_TTC** - Prix de l'abonnement mensuel, en euros toutes taxes comprises
 <br>Number:Currency<br>Unit: EUR<br>stateDescription : %.2f €/mois
@@ -53,9 +53,9 @@ Number Tarifs_Base_Puissance_souscrite "Puissance souscrite" <f7:bolt_fill> (Ele
 
 ### Flow Node-RED
 
-![TarifsBaseNodeRed](https://raw.githubusercontent.com/sebSmarthome/openHAB3-widget/main/Tutorial%20Codes/Tarifs_Base_Electricity/TarifsBaseNodeRed.jpg)
+![TarifsBaseNodeRed](https://raw.githubusercontent.com/sebSmarthome/openHAB3-widget/main/Wiki_Documents/Tarifs_Base_Electricity/TarifsBaseNodeRed.jpg)
 
-[Tarifs_Base_Electricity.json](https://raw.githubusercontent.com/sebSmarthome/openHAB3-widget/main/Tutorial%20Codes/Tarifs_Base_Electricity/Tarifs_Base_Electricity.json)
+[Tarifs_Base_Electricity.json](https://raw.githubusercontent.com/sebSmarthome/openHAB3-widget/main/Wiki_Documents/Tarifs_Base_Electricity/Tarifs_Base_Electricity.json)
 
 ```json
 [
