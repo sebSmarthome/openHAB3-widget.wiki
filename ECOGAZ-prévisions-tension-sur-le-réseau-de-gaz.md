@@ -24,6 +24,77 @@ Thing http:url:EcoGaz "HTTP Indice EcoGaz" [ baseURL="https://odre.opendatasoft.
     }
 ```
 
+YAML version of the Thing
+
+```yaml
+UID: http:url:EcoGaz
+label: HTTP Indice EcoGaz
+thingTypeUID: http:url
+configuration:
+  authMode: BASIC
+  ignoreSSLErrors: false
+  baseURL: https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/signal-ecogaz/records?order_by=gas_day
+    DESC&limit=6
+  delay: 0
+  stateMethod: GET
+  refresh: 30000
+  commandMethod: GET
+  timeout: 3000
+  bufferSize: 2048
+channels:
+  - id: last-failure
+    channelTypeUID: http:request-date-time
+    label: Last Failure
+    configuration: {}
+  - id: last-success
+    channelTypeUID: http:request-date-time
+    label: Last Success
+    configuration: {}
+  - id: Aujoudhui
+    channelTypeUID: http:string
+    label: Aujourd'hui
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.results[5].couleur_du_signal_fr
+      escapedUrl: true
+  - id: Demain
+    channelTypeUID: http:string
+    label: Demain
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.results[4].couleur_du_signal_fr
+      escapedUrl: true
+  - id: ApresDemain
+    channelTypeUID: http:string
+    label: Après demain
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.results[3].couleur_du_signal_fr
+      escapedUrl: true
+  - id: Jour3
+    channelTypeUID: http:string
+    label: 3ème jour
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.results[2].couleur_du_signal_fr
+      escapedUrl: true
+  - id: Jour4
+    channelTypeUID: http:string
+    label: 4ème jour
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.results[1].couleur_du_signal_fr
+      escapedUrl: true
+  - id: Jour5
+    channelTypeUID: http:string
+    label: 5ème jour
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.results[0].couleur_du_signal_fr
+      escapedUrl: true
+
+```
+
 ***
 
 ### Items
