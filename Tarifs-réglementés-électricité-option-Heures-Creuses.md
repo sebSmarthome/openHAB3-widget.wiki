@@ -13,22 +13,13 @@ Source des données : [Historique des tarifs réglementés de vente d'électrici
 [Tarifs_HCHP_Electricity.items](https://raw.githubusercontent.com/sebSmarthome/openHAB3-widget/main/Wiki_Documents/Tarifs_HCHP_Electricity/Tarifs_HCHP_Electricity.items)
 
 * **Tarifs_HCHP_PART_FIXE_TTC** - Prix de l'abonnement mensuel, en euros toutes taxes comprises
-<br>Number:Currency<br>Unit: EUR<br>stateDescription : %.2f €/mois
 * **Tarifs_HCHP_PART_FIXE_HT** - Prix de l'abonnement mensuel, en euros hors taxes
-<br>Number:Currency<br>Unit: EUR<br>stateDescription : %.2f €/mois
 * **Tarifs_HCHP_PART_VARIABLE_HC_TTC** - Prix du kWh consommé en heures creuses, en euros toutes taxes comprises
-<br>Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh
 * **Tarifs_HCHP_PART_VARIABLE_HC_HT** - Prix du kWh consommé en heures creuses, en euros hors taxes
-<br>Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh
 * **Tarifs_HCHP_PART_VARIABLE_HP_TTC** - Prix du kWh consommé en heures pleines, en euros toutes taxes comprises
-<br>Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh
 * **Tarifs_HCHP_PART_VARIABLE_HP_HT** - Prix du kWh consommé en heures pleines, en euros hors taxes
-<br>Number:Currency<br>Unit: EUR<br>stateDescription : %.4f €/kWh
 * **Tarifs_HCHP_Date** - Début de validité du tarif
-<br>DateTime<br>stateDescription : %1$te %1$tB %1$tY
-* **Tarifs_HCHP_Puissance_souscrite** - puissance souscrite du point de livraison
-<br>Number<br>commandDescription: options: 6=6kVA,9=9kVA,12=12kVA,15=15kVA,18=18kVA,24=24kVA,30=30kVA,36=36kVA
-<br>stateDescription: options: 6=6kVA,9=9kVA,12=12kVA,15=15kVA,18=18kVA,24=24kVA,30=30kVA,36=36kVA
+* **Tarifs_HCHP_Puissance_souscrite** - Puissance souscrite du point de livraison
 
 ```
 Group Electricite_Tarifs_HCHP
