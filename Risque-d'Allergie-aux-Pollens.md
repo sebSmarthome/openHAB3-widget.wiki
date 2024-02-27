@@ -44,6 +44,153 @@ Thing http:url:Indice_Pollens "HTTP Indice pollens" [ baseURL="https://www.polle
     }
 ```
 
+YAML version of the Thing
+
+```yaml
+UID: http:url:Indice_Pollens
+label: HTTP Indice pollens
+thingTypeUID: http:url
+configuration:
+  authMode: BASIC
+  ignoreSSLErrors: false
+  baseURL: https://www.pollens.fr/risks/thea/counties/<numéro département>
+  delay: 0
+  stateMethod: GET
+  refresh: 86400
+  commandMethod: GET
+  timeout: 3000
+  bufferSize: 2048
+channels:
+  - id: last-failure
+    channelTypeUID: http:request-date-time
+    label: Last Failure
+    configuration: {}
+  - id: last-success
+    channelTypeUID: http:request-date-time
+    label: Last Success
+    configuration: {}
+  - id: Indice
+    channelTypeUID: http:number
+    label: Indice Pollen
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.riskLevel
+  - id: Urticacees
+    channelTypeUID: http:number
+    label: Indice Urticacées
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.risks[0].level
+  - id: Tilleul
+    channelTypeUID: http:number
+    label: Indice Tilleul
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.risks[1].level
+  - id: Saule
+    channelTypeUID: http:number
+    label: Indice Saule
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.risks[2].level
+  - id: Platane
+    channelTypeUID: http:number
+    label: Indice Platane
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.risks[3].level
+  - id: Plantain
+    channelTypeUID: http:number
+    label: Indice Plantain
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.risks[4].level
+  - id: Peuplier
+    channelTypeUID: http:number
+    label: Indice Peuplier
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.risks[5].level
+  - id: Oseille
+    channelTypeUID: http:number
+    label: Indice Oseille
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.risks[6].level
+  - id: Olivier
+    channelTypeUID: http:number
+    label: Indice Olivier
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.risks[7].level
+  - id: Noisetier
+    channelTypeUID: http:number
+    label: Indice Noisetier
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.risks[8].level
+  - id: Graminees
+    channelTypeUID: http:number
+    label: Indice Graminées
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.risks[9].level
+  - id: Frene
+    channelTypeUID: http:number
+    label: Indice Frêne
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.risks[10].level
+  - id: Cupressacees
+    channelTypeUID: http:number
+    label: Indice Cupressacées
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.risks[11].level
+  - id: Chene
+    channelTypeUID: http:number
+    label: Indice Chêne
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.risks[12].level
+  - id: Chataignier
+    channelTypeUID: http:number
+    label: Indice Châtaignier
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.risks[13].level
+  - id: Charme
+    channelTypeUID: http:number
+    label: Indice Charme
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.risks[14].level
+  - id: Bouleau
+    channelTypeUID: http:number
+    label: Indice Bouleau
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.risks[15].level
+  - id: Aulne
+    channelTypeUID: http:number
+    label: Indice Aulne
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.risks[16].level
+  - id: Armoise
+    channelTypeUID: http:number
+    label: Indice Armoise
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.risks[17].level
+  - id: Ambroisies
+    channelTypeUID: http:number
+    label: Indice Ambroisies
+    configuration:
+      mode: READWRITE
+      stateTransformation: JSONPATH:$.risks[18].level
+
+```
 ***
 
 ### Items
