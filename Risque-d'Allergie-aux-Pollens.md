@@ -76,6 +76,18 @@ Number Pollens_Urticacees "Indice Urticacées" <pollen> (Pollens) ["Point"] {cha
 
 ***
 
+### Icons
+
+[Lien](https://github.com/sebSmarthome/openHAB3-widget/tree/0bc02477ed9c96d95b1bec6fef91cef3b53b5899/List_Item_for_use_with_List_Card/Pollens_List_Item/icons)
+
+![pollen.svg)](https://github.com/sebSmarthome/openHAB3-widget/raw/main/List_Item_for_use_with_List_Card/Pollens_List_Item/icons/pollen.svg)
+![pollen-0.svg](https://github.com/sebSmarthome/openHAB3-widget/raw/main/List_Item_for_use_with_List_Card/Pollens_List_Item/icons/pollen-0.svg)
+![pollen-1.svg](https://github.com/sebSmarthome/openHAB3-widget/raw/main/List_Item_for_use_with_List_Card/Pollens_List_Item/icons/pollen-1.svg)
+![pollen-2.svg](https://github.com/sebSmarthome/openHAB3-widget/raw/main/List_Item_for_use_with_List_Card/Pollens_List_Item/icons/pollen-2.svg)
+![pollen-3.svg](https://github.com/sebSmarthome/openHAB3-widget/raw/main/List_Item_for_use_with_List_Card/Pollens_List_Item/icons/pollen-3.svg)
+
+***
+
 ### Widget
 
 [Pollens_list_item](https://github.com/sebSmarthome/openHAB3-widget/tree/main/List_Item_for_use_with_List_Card/Pollens_List_Item)
