@@ -12,6 +12,10 @@ API: `https://www.pollens.fr/risks/thea/counties/<numéro département>`
 
 ### Things
 
+Remplacer <numéro département> dans l'URL par le numéro de votre département
+
+Exemple: `https://www.pollens.fr/risks/thea/counties/25`
+
 [French_Pollens.things](https://raw.githubusercontent.com/sebSmarthome/openHAB3-widget/main/Wiki_Documents/French_Pollens_Alert/French_Pollens.things)
 
 ```
