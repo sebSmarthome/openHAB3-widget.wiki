@@ -14,7 +14,7 @@ Il semble que le token utilisé soit celui de l'appli iOS, fonctionne très bien
 
 ### Things
 
-Remplacer <latitude> et < longitude > dans l'URL par vos coordonnées
+Remplacer < latitude > et < longitude > dans l'URL par vos coordonnées
 
 Exemple: `https://rpcache-aa.meteofrance.com/internet2018client/2.0/nowcast/rain?lat=47.237829&lon=6.0240539&token=__Wj7dVSTjV9YGu1guveLyDq0g7S7TfTjaHBTPTpO0kj8__`
 
