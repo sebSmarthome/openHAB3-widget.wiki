@@ -1,4 +1,8 @@
 Récupération et affichage des informations de prévisions de pluie dans l'heure ([Météo France](https://meteofrance.com/)) avec le [Binding HTTP](https://www.openhab.org/addons/bindings/http/)
+* [Things](https://github.com/sebSmarthome/openHAB3-widget/wiki/Pluie-dans-l'heure-M%C3%A9t%C3%A9o-France#things)
+* [Items](https://github.com/sebSmarthome/openHAB3-widget/wiki/Pluie-dans-l'heure-M%C3%A9t%C3%A9o-France#items)
+* [Rules](https://github.com/sebSmarthome/openHAB3-widget/wiki/Pluie-dans-l'heure-M%C3%A9t%C3%A9o-France#rules)
+* [Widget](https://github.com/sebSmarthome/openHAB3-widget/wiki/Pluie-dans-l'heure-M%C3%A9t%C3%A9o-France#widget)
 
 <img src="https://github.com/sebSmarthome/openHAB3-widget/raw/main/List_Item_for_use_with_List_Card/Rain_Forecast_One_Hour_List_Item/screenshots/Rain.jpg" width="688" height="408">
 
@@ -163,7 +167,7 @@ String Pluie_dans_lheure_Etat "Etat" <f7:doc_plaintext> (Pluie_dans_lheure) ["Po
 
 ***
 
-### Rule
+### Rules
 
 [French_Rain_Forecast_One_Hour(Rules).yaml](https://raw.githubusercontent.com/sebSmarthome/openHAB3-widget/main/Wiki_Documents/French_Rain_Forecast_One_Hour/French_Rain_Forecast_One_Hour(Rules).yaml)
 
