@@ -8,7 +8,7 @@ Source des données : [Météo France](https://meteofrance.com/)
 
 API: `https://rpcache-aa.meteofrance.com/internet2018client/2.0/nowcast/rain?lat=< latitude >&lon=< longitude >&token=__Wj7dVSTjV9YGu1guveLyDq0g7S7TfTjaHBTPTpO0kj8__`
 
-Il semble que le token utilisé soit celui de l'appli iOS, fonctionne très bien chez moi depuis 2020 (récupération des données toutes les 5 minutes). (cf. https://github.com/hacf-fr/meteofrance-api/issues/30 https://github.com/hacf-fr/meteofrance-api/blob/master/src/meteofrance_api/const.py#L1-L8 )
+Il semble que le token utilisé soit celui de l'appli iOS, fonctionne très bien chez moi depuis 2020 (récupération des données toutes les 5 minutes).</br>(cf. https://github.com/hacf-fr/meteofrance-api/issues/30</br>https://github.com/hacf-fr/meteofrance-api/blob/master/src/meteofrance_api/const.py#L1-L8 )
 
 ***
 
