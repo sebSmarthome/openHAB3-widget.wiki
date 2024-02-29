@@ -1,4 +1,4 @@
-Récupération des prévisions [Ecogaz](https://myecogaz.com/home) avec le [Binding HTTP](https://www.openhab.org/addons/bindings/http/)
+Récupération et affichage des prévisions [Ecogaz](https://myecogaz.com/home) avec le [Binding HTTP](https://www.openhab.org/addons/bindings/http/)
 
 * [Things](https://github.com/sebSmarthome/openHAB3-widget/wiki/ECOGAZ-pr%C3%A9visions-tension-sur-le-r%C3%A9seau-de-gaz#things)
 * [Items](https://github.com/sebSmarthome/openHAB3-widget/wiki/ECOGAZ-pr%C3%A9visions-tension-sur-le-r%C3%A9seau-de-gaz#items)
