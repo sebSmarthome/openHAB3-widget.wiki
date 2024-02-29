@@ -1,5 +1,10 @@
 Récupération des prévisions [Ecogaz](https://myecogaz.com/home) avec le [Binding HTTP](https://www.openhab.org/addons/bindings/http/)
 
+* [Things](https://github.com/sebSmarthome/openHAB3-widget/wiki/ECOGAZ-pr%C3%A9visions-tension-sur-le-r%C3%A9seau-de-gaz#things)
+* [Items](https://github.com/sebSmarthome/openHAB3-widget/wiki/ECOGAZ-pr%C3%A9visions-tension-sur-le-r%C3%A9seau-de-gaz#items)
+* [Icons](https://github.com/sebSmarthome/openHAB3-widget/wiki/ECOGAZ-pr%C3%A9visions-tension-sur-le-r%C3%A9seau-de-gaz#icons)
+* [Widget](https://github.com/sebSmarthome/openHAB3-widget/wiki/ECOGAZ-pr%C3%A9visions-tension-sur-le-r%C3%A9seau-de-gaz#widget)
+
 <img src="https://github.com/sebSmarthome/openHAB3-widget/raw/main/List_Item_for_use_with_List_Card/Ecogaz_List_Item/screenshots/Ecogaz.jpg" width="461" height="389">
 
 ***
