@@ -907,6 +907,11 @@ actions:
 
 ### Widget
 
+[Rain_Forecast_One_Hour_Card](https://github.com/sebSmarthome/openHAB3-widget/tree/main/Cards/Rain_Forecast_One_Hour_Card)
+
+<img src="https://github.com/sebSmarthome/openHAB3-widget/blob/main/Cards/Rain_Forecast_One_Hour_Card/screenshots/RainCard.jpg" width="385" height="185">
+<img src="https://github.com/sebSmarthome/openHAB3-widget/blob/main/Cards/Rain_Forecast_One_Hour_Card/screenshots/RainCardWhite.jpg" width="385" height="185">
+
 [Rain_Forecast_One_Hour_List_Item](https://github.com/sebSmarthome/openHAB3-widget/tree/main/List_Item_for_use_with_List_Card/Rain_Forecast_One_Hour_List_Item)
 
 <img src="https://github.com/sebSmarthome/openHAB3-widget/raw/main/List_Item_for_use_with_List_Card/Rain_Forecast_One_Hour_List_Item/screenshots/Rain.jpg" width="344" height="204">
