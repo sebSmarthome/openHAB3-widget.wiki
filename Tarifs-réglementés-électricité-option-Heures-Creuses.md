@@ -1,5 +1,10 @@
 Flow Node-RED et widget pour affichage des tarifs réglementés (abonnement Heures creuses/Heures pleines)<br>Choix de la puissance souscrite (6kVA-9kVA-12kVA-15kVA-18kVA-24kVA-30kVA-36kVA)
 
+* [Items](https://github.com/sebSmarthome/openHAB3-widget/wiki/Tarifs-r%C3%A9glement%C3%A9s-%C3%A9lectricit%C3%A9-option-Heures-Creuses#items)
+* [Widget](https://github.com/sebSmarthome/openHAB3-widget/wiki/Tarifs-r%C3%A9glement%C3%A9s-%C3%A9lectricit%C3%A9-option-Heures-Creuses#widget)
+* [Nœuds Node-RED](https://github.com/sebSmarthome/openHAB3-widget/wiki/Tarifs-r%C3%A9glement%C3%A9s-%C3%A9lectricit%C3%A9-option-Heures-Creuses#n%C5%93uds-node-red)
+* [Flow Node-RED](https://github.com/sebSmarthome/openHAB3-widget/wiki/Tarifs-r%C3%A9glement%C3%A9s-%C3%A9lectricit%C3%A9-option-Heures-Creuses#flow-node-red)
+
 <img src="https://raw.githubusercontent.com/sebSmarthome/openHAB3-widget/main/List_Item_for_use_with_List_Card/TarifsHC_Electricity_List_Item/screenshots/tarifselec.jpg" width="387" height="346">
 
 ***
