@@ -1,5 +1,9 @@
 Récupération des informations des risques d'Allergie aux Pollens avec le [Binding HTTP](https://www.openhab.org/addons/bindings/http/)
 
+* [Things](https://github.com/sebSmarthome/openHAB3-widget/wiki/Risque-d'Allergie-aux-Pollens#things)
+* [Items](https://github.com/sebSmarthome/openHAB3-widget/wiki/Risque-d'Allergie-aux-Pollens#items)
+* [Widget](https://github.com/sebSmarthome/openHAB3-widget/wiki/Risque-d'Allergie-aux-Pollens#widget)
+
 <img src="https://github.com/sebSmarthome/openHAB3-widget/raw/main/List_Item_for_use_with_List_Card/Pollens_List_Item/screenshots/Pollens.jpg" width="463" height="360">
 
 ***
