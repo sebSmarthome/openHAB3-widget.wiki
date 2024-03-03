@@ -36,7 +36,7 @@ Dans l'URL remplacer
 [French_VigiEau.things](https://github.com/sebSmarthome/openHAB3-widget/blob/main/Wiki_Documents/French_VigiEau/French_VigiEau.things)
 
 ```
-Thing http:url:VigiEau "HTTP VigiEau" [ baseURL="https://api.vigieau.beta.gouv.fr/reglementation?lon=<latitude>&lat=<logitude>&commune=<code insee>&profil=<profil>", refresh=43200, delay=0 ] {
+Thing http:url:VigiEau "HTTP VigiEau" [ baseURL="https://api.vigieau.beta.gouv.fr/reglementation?lon=<latitude>&lat=<longitude>&commune=<code insee>&profil=<profil>", refresh=43200, delay=0 ] {
     Channels:
         Type datetime : Debut_validite "Début validité" [ stateTransformation="JSONPATH:$.arrete.dateDebutValidite" ]
         Type datetime : Fin_validite "Fin validité" [ stateTransformation="JSONPATH:$.arrete.dateFinValidite" ]
