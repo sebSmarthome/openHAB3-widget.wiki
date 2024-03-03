@@ -20,9 +20,9 @@ API: `https://api.vigieau.gouv.fr/reglementation?lon=3.16265&lat=43.37829&commun
 
 | Nom du paramètre | Description |
 | --- | --- |
-| `lon`, `lat` | Coordonnées WGS-84 du lieu dont on veut récupérer la réglementation applicable |
-| `commune` | Code INSEE de la commune de rattachement (obligatoire) |
-| `profil` | Catégorie d’usager à prendre en compte pour la liste des restrictions en vigueur (`particulier`, `exploitation`, `collectivite`, `entreprise`). Par défaut l’appel est réalisé pour `particulier`. |
+| `lon`, `lat` | Coordonnées du lieu dont on veut récupérer la réglementation applicable |
+| `commune` | Code INSEE de la commune de rattachement |
+| `profil` | Catégorie d’usager à prendre en compte pour la liste des restrictions en vigueur (`particulier`, `exploitation`, `collectivite`, `entreprise`) |
 
 ***
 
@@ -30,7 +30,7 @@ API: `https://api.vigieau.gouv.fr/reglementation?lon=3.16265&lat=43.37829&commun
 
 Dans l'URL remplacer
 * < latitude > et < longitude > par les coordonnées du lieu dont on veut récupérer la réglementation applicable
-* < code insee > par le code INSEE de la commune de rattachement (obligatoire)
+* < code insee > par le code INSEE de la commune de rattachement
 * < profil > par la Catégorie d’usager à prendre en compte pour la liste des restrictions en vigueur (particulier, exploitation, collectivite, entreprise)
 
 [French_VigiEau.things](https://github.com/sebSmarthome/openHAB3-widget/blob/main/Wiki_Documents/French_VigiEau/French_VigiEau.things)
