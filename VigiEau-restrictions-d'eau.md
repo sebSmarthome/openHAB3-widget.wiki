@@ -1,3 +1,6 @@
+[Mise à jour] 29/09/24
+
+
 Nos nappes phréatiques sont basses, nous devons tous faire attention à notre consommation d’eau. Avec [VigiEau](https://vigieau.gouv.fr/) rester informé sur votre situation locale
 
 Récupération des informations avec le [Binding HTTP](https://www.openhab.org/addons/bindings/http/)
@@ -10,11 +13,11 @@ Récupération des informations avec le [Binding HTTP](https://www.openhab.org/a
 
 ***
 
-Source des données : [Donnée Sécheresse - Propluvia](https://www.data.gouv.fr/fr/datasets/donnee-secheresse-propluvia/)
+Source des données : [Donnée Sécheresse - Propluvia](https://www.data.gouv.fr/fr/datasets/donnee-secheresse-vigieau/)
 
-API: `https://api.vigieau.gouv.fr/reglementation?lon=3.16265&lat=43.37829&commune=34148&profil=exploitation`
+Exemple API : `https://api.vigieau.gouv.fr/api/zones?lon=3.16265&lat=43.37829&commune=34148&profil=exploitation&zoneType=SUP`
 
-[Github API](https://github.com/MTES-MCT/vigieau-backend/tree/master)
+[Github API](https://github.com/MTES-MCT/vigieau-api)
 
 #### Paramètres de la requête
 
@@ -23,6 +26,7 @@ API: `https://api.vigieau.gouv.fr/reglementation?lon=3.16265&lat=43.37829&commun
 | `lon`, `lat` | Coordonnées du lieu dont on veut récupérer la réglementation applicable |
 | `commune` | Code INSEE de la commune de rattachement |
 | `profil` | Catégorie d’usager à prendre en compte pour la liste des restrictions en vigueur (`particulier`, `exploitation`, `collectivite`, `entreprise`) |
+| `zoneType` | Type d'eau (classé par zone) sur lequel s'applique les restrictions ('SUP', 'SOU', 'AEP'). Si non renseigné, renvoie toutes les zones. |
 
 ***
 
@@ -32,15 +36,16 @@ Dans l'URL remplacer
 * < latitude > et < longitude > par les coordonnées du lieu dont on veut récupérer la réglementation applicable
 * < code insee > par le code INSEE de la commune de rattachement
 * < profil > par la Catégorie d’usager à prendre en compte pour la liste des restrictions en vigueur (particulier, exploitation, collectivite, entreprise)
+* < zoneType > par le Type d'eau (classé par zone) sur lequel s'applique les restrictions en vigueur (Robinet, Cours d'eau & Rivière, Nappes).
 
 [French_VigiEau.things](https://github.com/sebSmarthome/openHAB3-widget/blob/main/Wiki_Documents/French_VigiEau/French_VigiEau.things)
 
 ```
-Thing http:url:VigiEau "HTTP VigiEau" [ baseURL="https://api.vigieau.beta.gouv.fr/reglementation?lon=<latitude>&lat=<longitude>&commune=<code insee>&profil=<profil>", refresh=43200, delay=0 ] {
+Thing http:url:VigiEau "https://api.vigieau.gouv.fr/api/zones?lon=< latitude >&lat=< longitude >&commune=< code insee >&profil=< profil >&zoneType=< zone Type >", refresh=43200, delay=0 ] {
     Channels:
         Type datetime : Debut_validite "Début validité" [ stateTransformation="JSONPATH:$.arrete.dateDebutValidite" ]
         Type datetime : Fin_validite "Fin validité" [ stateTransformation="JSONPATH:$.arrete.dateFinValidite" ]
-        Type string : Niveau_Alerte "Niveau Alerte" [ stateTransformation="JSONPATH:$.niveauAlerte" ]
+        Type string : Niveau_Alerte "Niveau Alerte" [ stateTransformation="JSONPATH:$.niveauGravite" ]
         Type string : Arrete_restriction "Arrêté de restriction" [ stateTransformation="JSONPATH:$.arrete.cheminFichier" ]
         Type string : Arrete_cadre_prefectoral "Arrêté cadre préfectoral" [ stateTransformation="JSONPATH:$.arrete.cheminFichierArreteCadre" ]
     }
@@ -55,7 +60,7 @@ thingTypeUID: http:url
 configuration:
   authMode: BASIC
   ignoreSSLErrors: false
-  baseURL: https://api.vigieau.beta.gouv.fr/reglementation?lon=<latitude>&lat=<logitude>&commune=<code insee>&profil=<profil>
+  baseURL: https://api.vigieau.gouv.fr/api/zones?lon=< latitude >&lat=< longitude >&commune=< code insee >&profil=< profil >&zoneType=< zone Type >
   delay: 0
   stateMethod: GET
   refresh: 43100
@@ -88,7 +93,7 @@ channels:
     label: Niveau Alerte
     configuration:
       mode: READWRITE
-      stateTransformation: JSONPATH:$.niveauAlerte
+      stateTransformation: JSONPATH:$.niveauGravite
   - id: Arrete_restriction
     channelTypeUID: http:string
     label: Arrêté de restriction
