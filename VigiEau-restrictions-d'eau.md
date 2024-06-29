@@ -34,8 +34,8 @@ Exemple API : `https://api.vigieau.gouv.fr/api/zones?lon=3.16265&lat=43.37829&co
 Dans l'URL remplacer
 * < latitude > et < longitude > par les coordonnées du lieu dont on veut récupérer la réglementation applicable
 * < code insee > par le code INSEE de la commune de rattachement
-* < profil > par la Catégorie d’usager à prendre en compte pour la liste des restrictions en vigueur (particulier, exploitation, collectivite, entreprise)
-* < zoneType > par le Type d'eau (classé par zone) sur lequel s'applique les restrictions en vigueur (`SUP` Robinet, `SOU` Cours d'eau & Rivière, `AEP` Nappes).
+* < profil > par la Catégorie d’usager à prendre en compte pour la liste des restrictions en vigueur `particulier`, `exploitation`, `collectivite`, `entreprise`
+* < zoneType > par le Type d'eau (classé par zone) sur lequel s'applique les restrictions en vigueur `SUP` Robinet, `SOU` Cours d'eau & Rivière, `AEP` Nappes.
 
 [French_VigiEau.things](https://github.com/sebSmarthome/openHAB3-widget/blob/main/Wiki_Documents/French_VigiEau/French_VigiEau.things)
 
