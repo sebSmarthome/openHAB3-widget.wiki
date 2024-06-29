@@ -1,5 +1,4 @@
-[Mise à jour] 29/09/24
-
+[Mise à jour] 29/09/24 - Utilisation nouvelle API
 
 Nos nappes phréatiques sont basses, nous devons tous faire attention à notre consommation d’eau. Avec [VigiEau](https://vigieau.gouv.fr/) rester informé sur votre situation locale
 
@@ -26,7 +25,7 @@ Exemple API : `https://api.vigieau.gouv.fr/api/zones?lon=3.16265&lat=43.37829&co
 | `lon`, `lat` | Coordonnées du lieu dont on veut récupérer la réglementation applicable |
 | `commune` | Code INSEE de la commune de rattachement |
 | `profil` | Catégorie d’usager à prendre en compte pour la liste des restrictions en vigueur (`particulier`, `exploitation`, `collectivite`, `entreprise`) |
-| `zoneType` | Type d'eau (classé par zone) sur lequel s'applique les restrictions ('SUP', 'SOU', 'AEP'). Si non renseigné, renvoie toutes les zones. |
+| `zoneType` | Type d'eau (classé par zone) sur lequel s'applique les restrictions (`SUP`, `SOU`, `AEP`). Si non renseigné, renvoie toutes les zones. |
 
 ***
 
@@ -36,7 +35,7 @@ Dans l'URL remplacer
 * < latitude > et < longitude > par les coordonnées du lieu dont on veut récupérer la réglementation applicable
 * < code insee > par le code INSEE de la commune de rattachement
 * < profil > par la Catégorie d’usager à prendre en compte pour la liste des restrictions en vigueur (particulier, exploitation, collectivite, entreprise)
-* < zoneType > par le Type d'eau (classé par zone) sur lequel s'applique les restrictions en vigueur (Robinet, Cours d'eau & Rivière, Nappes).
+* < zoneType > par le Type d'eau (classé par zone) sur lequel s'applique les restrictions en vigueur (`SUP` Robinet, `SOU` Cours d'eau & Rivière, `AEP` Nappes).
 
 [French_VigiEau.things](https://github.com/sebSmarthome/openHAB3-widget/blob/main/Wiki_Documents/French_VigiEau/French_VigiEau.things)
 
