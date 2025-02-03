@@ -114,7 +114,7 @@ channels:
 [French_VigiEau.items](https://raw.githubusercontent.com/sebSmarthome/openHAB3-widget/main/Wiki_Documents/French_VigiEau/French_VigiEau.items)
 
 ```
-Group VigiEau "VigiEau" <vigieau> ["WebService"]
+Group VigiEau "VigiEau" <vigieau> ["WebService"] {listWidget="oh-list-item" [subtitle="=@'VigiEau_Niveau_Alerte'", title="VigiEau", icon="vigieau"]}
 DateTime VigiEau_Debut_validite "Début validité" <f7:calendar> (VigiEau) ["Point"] {channel="http:url:VigiEau:Debut_validite", stateDescription=""[pattern="%1$te %1$tb"]}
 DateTime VigiEau_Fin_validite "Fin validité" <f7:calendar> (VigiEau) ["Point"] {channel="http:url:VigiEau:Fin_validite", stateDescription=""[pattern="%1$te %1$tb"]}
 String VigiEau_Niveau_Alerte "Niveau Alerte" <f7:drop_triangle_fill> (VigiEau) ["Point"] {channel="http:url:VigiEau:Niveau_Alerte"}
